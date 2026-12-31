@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#fff0f5">
+    <title>Our Little Story | One Year</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" src="Daylight   Taylor Swift.m4a" autoplay loop preload="auto"></audio>
+
+    <div class="music-toast" id="musicNotice" role="status" aria-live="polite">Tap anywhere to start music ♪</div>
+    <main class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Our Little Story home">♡ <span>our little story</span></a>
+        <div class="topbar-actions">
+          <button type="button" class="music-toggle" id="musicToggle" aria-label="Toggle background music" aria-pressed="false">
+            <span class="music-icon" aria-hidden="true">♪</span>
+            <span class="music-label">Play music</span>
+          </button>
+          <span class="anniversary-tag">ONE YEAR ANNIVERSARY</span>
+        </div>
+      </header>
+
+      <!-- PAGE 1: PASSWORD -->
+      <section class="page active" id="passwordPage">
+        <div class="welcome-card">
+          <div class="heart-icon">♡</div>
+          <p class="eyebrow">A LITTLE PLACE FOR ME AND YOU</p>
+          <h1>Two little worlds,<br><em>one lovely story.</em></h1>
+          <!-- <p class="intro">A turtle, a little cat, white tulips and sunflowers — and a year of memories that belong to us.</p> -->
+          <form id="passwordForm" class="password-form">
+            <label for="passwordInput">Enter our four-digit secret code</label>
+            <div class="pin-wrap">
+              <input id="passwordInput" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="• • • •" autocomplete="one-time-code" aria-label="Four digit password" required>
+              <span class="pin-lock" aria-hidden="true">♡</span>
+            </div>
+            <div class="number-pad" aria-label="Number keypad">
+              <button type="button" class="number-key" data-digit="1">1</button>
+              <button type="button" class="number-key" data-digit="2">2</button>
+              <button type="button" class="number-key" data-digit="3">3</button>
+              <button type="button" class="number-key" data-digit="4">4</button>
+              <button type="button" class="number-key" data-digit="5">5</button>
+              <button type="button" class="number-key" data-digit="6">6</button>
+              <button type="button" class="number-key" data-digit="7">7</button>
+              <button type="button" class="number-key" data-digit="8">8</button>
+              <button type="button" class="number-key" data-digit="9">9</button>
+              <button type="button" class="number-key key-clear" data-action="clear">Clear</button>
+              <button type="button" class="number-key" data-digit="0">0</button>
+              <button type="button" class="number-key key-delete" data-action="delete">⌫</button>
+            </div>
+            <p class="error-message" id="passwordError" aria-live="polite">Four little numbers hold a little surprise ♡</p>
+            <p class="babe-prompt">Please press the button babe 💗</p>
+            <button class="primary-button" type="submit">Unlock our story <span>→</span></button>
+          </form>
+          <p class="tiny-note">Hint: four little numbers, just for us ♡</p>
+        </div>
+      </section>
+
+      <!-- PAGE 2: ANNIVERSARY MESSAGE -->
+      <section class="page" id="messagePage">
+        <div class="content-card message-card">
+          <p class="eyebrow">CHAPTER 01 · THE BEGINNING</p>
+          <span class="big-heart">♡</span>
+          <h2>Happy one-year anniversary!</h2>
+          <p class="message-lead">One year of memories, little moments, and a story with our own special symbols.</p>
+          <div class="message-copy">
+            <p>Dear <span class="editable" contenteditable="true" spellcheck="false">My Little Babe</span>,</p>
+            <p>It is hard to believe that a whole year has passed. Thank you for being part of so many moments that have become special to me. From the simple conversations to the memories we have made, each one has a place in my heart.</p>
+            <p>အဆောင်မှာနေရင်း မူး"နဲ့အမကိုချစ်သူဖြစ်အောင် စိတ်ဆိုးဆိုးနဲ့ပြောခဲ့တဲ့ အချိန်က စပြီး အမတို့ချစ်သူဖြစ်တာ 365 ရက်ပြည့်သွားခဲ့ပြီနော်။
+              စိတ်ဆိုးတာတွေ စိတ်ကောက်တာတွေ ပျက်ခဲ့ကျတာတွေနဲ့ မပျော်ရွှင်ပဲဖြစ်ခဲ့ရတာတွေများခဲ့တယ်။
+              ပျော်ခဲ့ရတာတွေလဲရှိပေမဲ့ မပျော်အောင်လုပ်တာနဲ့ယှဉ်လိုက်ရင် နည်းနေပါသေးတယ်။ အမကိုချစ်ရင် အမဂရုစိုက်မှ ဂရုစိုက်တာထက် ကိုယ့်ကိုယ်တိုင်လဲ ဂရုစိုက်ပါ babe။
+              အခက်အခဲတွေအများကြီးမတွေ့ကြုံရသေးပေမဲ့ အမတို့အတွက် ခရီးက ခက်ခဲဦးမယ်ဆိုတာသိနေတာမို့ အတူတူဖြတ်ကျော်တဲ့အချိန်မှာ အသေးအဖွဲလေးတွေစိတ်ခုနိုင်သလို အကြီး"လဲစိတ်ခုနိုင်တယ်ကွယ်။ အဲ့တော့ တစ်ယောက်ကိုတစ်ယောက် တန်ဖိုးထားမှုနဲ့ သံယောဇဉ်ရယ် မေတ္တာတရားတွေနဲ့ ရှေ့ဆက်ကျရအောင်။ မေတ္တာက အချစ်တွေကိုအေးချမ်းမှုပေးနိုင်မှာပါ။အမတို့ အခုကစပြီးတော့ ပိုပြီးစိတ်ရှည်ပြီးတော့ တစ်ယောက်ကိုတစ်ယောက် နားလည်မှုရှိစွာနေသွားကျ‌ရအောင်နော် အမရဲ့ကလေး။
+              အများကြီးချစ်တယ်နော်။ အာဘွား"😘😘</p>
+            <!-- <p>This little website is a collection of moments for our. I hope it reminds you how much I appreciate you and how happy I am that we got to share this chapter together.</p> -->
+            <!-- <p>Here is to our first year, and to many more memories we can make together.</p> -->
+          </div>
+          <p class="signature">With love, <span contenteditable="true" spellcheck="false">A Ma</span> ♡</p>
+          <button class="primary-button next-button" data-next="galleryPage">See our memories <span>→</span></button>
+        </div>
+      </section>
+
+      <!-- PAGE 3: SEVEN PHOTOS -->
+      <section class="page" id="galleryPage">
+        <div class="gallery-heading">
+          <p class="eyebrow">CHAPTER 02 · OUR LITTLE UNIVERSE</p>
+          <h2>Seven memories, <em>one story.</em></h2>
+          <!-- <p>Choose a photo for each memory. Your photos stay on this device while the page is open.</p> -->
+        </div>
+        <div class="photo-grid" id="photoGrid">
+          <label class="photo-card has-photo"><input type="file" accept="image/*"><img class="photo-preview" src="hercute.jpg" alt="So cute babe😍"><span class="photo-number">01</span><span class="photo-caption" contenteditable="true" spellcheck="false">So cute babe 😍</span></label>
+          <label class="photo-card has-photo"><input type="file" accept="image/*"><img class="photo-preview" src="herselfphoto.jpg" alt="My favourite Camera Angle 📸"><span class="photo-number">02</span><span class="photo-caption" contenteditable="true" spellcheck="false">My favourite Camera Angle 📸</span></label>
+          <label class="photo-card has-photo"><input type="file" accept="image/*"><img class="photo-preview" src="handsholding.jpg" alt="Our happy moment"><span class="photo-number">03</span><span class="photo-caption" contenteditable="true" spellcheck="false">Our happy moment 👭</span></label>
+          <label class="photo-card has-photo"><input type="file" accept="image/*"><img class="photo-preview" src="moviedateticket.jpg" alt="A favourite day"><span class="photo-number">04</span><span class="photo-caption" contenteditable="true" spellcheck="false">A favourite day 📅</span></label>
+          <label class="photo-card has-photo"><input type="file" accept="image/*"><img class="photo-preview" src="herwithdog.jpg" alt="A lovely little moment"><span class="photo-number">05</span><span class="photo-caption" contenteditable="true" spellcheck="false">A lovely little moment 🐶</span></label>
+          <label class="photo-card has-photo"><input type="file" accept="image/*"><img class="photo-preview" src="myphoto.jpg" alt="Together"><span class="photo-number">06</span><span class="photo-caption" contenteditable="true" spellcheck="false">Your Turtle 🐢</span></label>
+          <label class="photo-card has-photo"><input type="file" accept="image/*"><img class="photo-preview" src="giftfromher.jpg" alt="Birthday gift from my little babe 🎁"><span class="photo-number">07</span><span class="photo-caption" contenteditable="true" spellcheck="false">Birthday gift from my little babe 🎁</span></label>
+        </div>
+        <div class="button-row">
+          <button class="secondary-button" data-back="messagePage">← Back</button>
+          <button class="primary-button" data-next="futurePage">A wish for our future <span>→</span></button>
+        </div>
+      </section>
+
+      <!-- PAGE 4: FUTURE -->
+      <section class="page" id="futurePage">
+        <div class="content-card future-card">
+          <p class="eyebrow">CHAPTER 03 · WHAT COMES NEXT</p>
+          <div class="sun-icon">♡</div>
+          <h2>Our next chapters.</h2>
+          <p class="message-lead">The best part of a story is that there is still more to write.</p>
+          <div class="future-copy">
+            <p>My wish for us is simple: may we keep growing, keep learning, and keep choosing kindness and understanding. I hope we get to discover new places, celebrate little wins, support each other through difficult days, and create many more memories.</p>
+            <p>We do not need to know exactly what the future looks like. I just hope we keep communicating honestly, respecting each other, and making time for the things that matter.</p>
+            <p>Thank you for this first year. Whatever comes next, I hope it brings us more reasons to smile and more moments worth remembering.</p>
+          </div>
+          <div class="symbol-row"><span title="Turtle">🐢</span><span title="Cat">🐱</span><span title="White tulip">🤍🌷</span><span title="Sunflower">🌻</span></div>
+          <div class="final-note">To one year down, and many chapters ahead. <span>♡</span></div>
+          <button class="secondary-button restart-button" id="restartButton">↻ Read our story again</button>
+        </div>
+        <footer class="footer-note">A little website for a very special anniversary · Made with ♡</footer>
+      </section>
+    </main>
+
+    <div class="flower-decoration flower-left" aria-hidden="true">🌷</div>
+    <div class="flower-decoration flower-right" aria-hidden="true">🌻</div>
+
+    <div class="message-modal" id="messageModal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-flower" id="modalFlower">🌷</div>
+        <p class="eyebrow" id="modalEyebrow">A LITTLE MESSAGE</p>
+        <h2 id="modalTitle">A tiny surprise</h2>
+        <p id="modalText">Your message will appear here.</p>
+        <button class="primary-button" id="modalAction" type="button">Okay ♡</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
